@@ -1,0 +1,6 @@
+.portfolio { max-width: 1440px; margin: 0 auto; padding: 20px; }
+.portfolio h1 { margin: 0 0 6px; }
+#period-summary { margin: 0 0 16px; font-variant-numeric: tabular-nums; }
+.controls { display: flex; flex-wrap: wrap; gap: 12px 24px; margin-bottom: 12px; }
+.controls > div { display: flex; flex-wrap: wrap; gap: 6px; }
+.controls button { padding: 6px 10px; cursor: pointer; }
