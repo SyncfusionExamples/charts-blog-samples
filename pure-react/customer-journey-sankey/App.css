@@ -1,0 +1,108 @@
+.app {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 20px 24px;
+  font-family: Roboto, 'Segoe UI', Arial, sans-serif;
+  color: #1f2933;
+}
+
+.app h1 {
+  font-size: 22px;
+  margin: 0 0 4px;
+}
+
+.sample-note {
+  margin: 0 0 14px;
+  font-size: 13px;
+  color: #5b6b7f;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+
+.toolbar fieldset {
+  border: 1px solid #d5dbe3;
+  border-radius: 6px;
+  padding: 6px 10px 8px;
+  display: flex;
+  gap: 6px;
+}
+
+.toolbar legend {
+  font-size: 12px;
+  color: #5b6b7f;
+  padding: 0 4px;
+}
+
+.toolbar button {
+  border: 1px solid #c3ccd7;
+  background: #fff;
+  border-radius: 4px;
+  padding: 5px 10px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.toolbar button[aria-pressed='true'] {
+  background: #1f4e79;
+  border-color: #1f4e79;
+  color: #fff;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 340px;
+  gap: 16px;
+  align-items: start;
+}
+
+.chart-card,
+.leak-report {
+  border: 1px solid #e1e6ec;
+  border-radius: 8px;
+  background: #fff;
+  padding: 8px;
+}
+
+.leak-report h2 {
+  font-size: 15px;
+  margin: 6px 6px 10px;
+}
+
+.leak-report table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.leak-report th,
+.leak-report td {
+  text-align: left;
+  padding: 6px;
+  border-bottom: 1px solid #eef1f4;
+}
+
+.leak-report td:nth-child(n + 3),
+.leak-report th:nth-child(n + 3) {
+  text-align: right;
+}
+
+.leak-report tr.severe td:last-child {
+  color: #d93025;
+  font-weight: 600;
+}
+
+.journey-tooltip {
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}
