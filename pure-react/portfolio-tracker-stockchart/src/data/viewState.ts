@@ -48,4 +48,3 @@ export function readViewState(
     gaps: params.get('gaps') === '1',
   };
 }
- 
