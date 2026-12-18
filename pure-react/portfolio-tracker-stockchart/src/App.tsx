@@ -25,18 +25,19 @@ export default function App() {
  
   return (
     <main className="portfolio">
-      <header>
+      <header className="portfolio-header">
         <h1>
           Portfolio tracker <small>(sample data, not investment advice)</small>
         </h1>
-        <p id="period-summary">
+        <p id="period-summary" className="portfolio-summary">
           {fmt.format(range[0])} to {fmt.format(range[1])}: portfolio{' '}
           {formatPct(portfolioReturn(holdings, period))}
         </p>
       </header>
  
-      <nav className="controls">
-        <div role="group" aria-label="Holding shown as candles">
+      <nav className="portfolio-controls">
+        <div className="portfolio-group" role="group" aria-label="Holding shown as candles">
+          <span className="portfolio-group-label">Holding</span>
           {holdings.map((h) => (
             <button
               key={h.symbol}
@@ -48,7 +49,8 @@ export default function App() {
             </button>
           ))}
         </div>
-        <div role="group" aria-label="View">
+        <div className="portfolio-group" role="group" aria-label="View">
+          <span className="portfolio-group-label">View</span>
           <button
             type="button"
             aria-pressed={mode === 'compare'}

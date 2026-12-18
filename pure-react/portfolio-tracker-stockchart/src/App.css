@@ -1,4 +1,4 @@
-.portfolio { box-sizing: border-box; max-width: 1440px; margin: 0 auto; padding: 20px; }
+.portfolio { box-sizing: border-box; width: 100%; max-width: 1440px; margin: 0 auto; padding: 20px; text-align: left; }
 .portfolio-header { margin-bottom: 16px; }
 .portfolio-header h1 { margin: 0 0 6px; color: #24232a; font-family: Roboto, "Segoe UI", system-ui, sans-serif; font-size: 24px; font-weight: 600; }
 .portfolio-header h1 small { color: #686770; font-size: 13px; font-weight: 400; }
