@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Essential JS 2</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+    <meta name="description" content="Essential JS 2" />
+    <meta name="author" content="Syncfusion" />
+    <link rel="shortcut icon" href="resources/favicon.ico" />
+    <link href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" rel="stylesheet" />
+</head>
+
+<div style="padding: 15px;">
+
+    <h2>Explore 10 Years of Minute-Level Stock Prices</h2>
+
+    <p>
+        Explore 982,800 synthetic minute-level OHLC candles
+        using the Syncfusion JavaScript StockChart.
+    </p>
+
+    <div style="margin-bottom: 10px;">
+
+        <label for="groupInterval">
+            <strong>Aggregation interval:</strong>
+        </label>
+
+        <select id="groupInterval">
+
+            <option value="1m">1 Minute</option>
+            <option value="5m">5 Minutes</option>
+            <option value="15m">15 Minutes</option>
+            <option value="30m">30 Minutes</option>
+            <option value="1h">1 Hour</option>
+            <option value="1d">1 Day</option>
+            <option value="1w">1 Week</option>
+            <option value="1mo" selected>1 Month</option>
+
+        </select>
+
+    </div>
+
+    <div id="status" style="margin-bottom: 10px;"></div>
+
+    <div id="container"></div>
+
+</div>
+<script type="module" src="/src/main.ts"></script> 
+</html>
