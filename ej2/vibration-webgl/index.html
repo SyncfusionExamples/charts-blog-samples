@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"> 
+<head> 
+  <meta charset="UTF-8" /> 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" /> 
+  <title>WebGL Drivetrain Vibration Analysis</title> 
+</head> 
+<body> 
+  <div class="main-container"> 
+    <h2>Drivetrain Vibration Analysis using WebGL</h2> 
+    <p>Analyze machine vibration data using GPU-accelerated WebGL rendering in Syncfusion EJ2 Charts.</p> 
+    <div class="toolbar"> 
+      <label for="points">Data points:</label> 
+      <select id="points"> 
+        <option value="100000">500,000</option> 
+        <option value="1000000" selected>5 Million</option> 
+        <option value="5000000">25 Million</option> 
+        <option value="20000000">100 Million</option> 
+      </select> 
+      <button id="previous">Previous Spike</button> 
+      <button id="next">Next Spike</button> 
+      <button id="reset">Show Full Recording</button> 
+    </div> 
+    <div id="progress"></div> 
+    <div id="container"></div> 
+    <div class="information"> 
+      <p id="total-points"></p> 
+      <p id="render-time"></p> 
+      <p id="renderer-status"></p> 
+      <p id="spike-info"></p> 
+    </div> 
+  </div> 
+  <script type="module" src="/src/main.ts"></script> 
+</body> 
+</html> 

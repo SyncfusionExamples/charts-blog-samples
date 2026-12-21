@@ -1,0 +1,13 @@
+body { margin: 0; padding: 20px; font-family: Arial, sans-serif; background: #f5f7fa; } 
+.main-container { max-width: 1400px; margin: 0 auto; padding: 20px; background: #fff; border-radius: 8px; } 
+h2 { margin-bottom: 10px; } 
+.toolbar { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; margin: 20px 0; } 
+.toolbar select, .toolbar button { padding: 9px 14px; border: 1px solid #ccc; border-radius: 4px; font-size: 14px; } 
+.toolbar button { background: #2563eb; color: white; cursor: pointer; } 
+.toolbar button:hover { background: #1d4ed8; } 
+#container { width: 100%; min-height: 500px; } 
+#progress { margin: 12px 0; color: #2563eb; font-weight: 500; } 
+.information { margin-top: 20px; padding: 15px; background: #f1f5f9; border-radius: 6px; } 
+.information p { margin: 8px 0; } 
+#renderer-status { font-weight: 600; color: #047857; } 
+#spike-info { color: #b45309; } 
