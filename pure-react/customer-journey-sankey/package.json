@@ -11,6 +11,7 @@
   },
   "dependencies": {
     "@syncfusion/react-base": "^35.2.12",
+    "@syncfusion/react-sankey": "^36.1.28",
     "@syncfusion/react-svg-tooltip": "^35.2.16",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
