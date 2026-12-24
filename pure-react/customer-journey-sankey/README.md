@@ -31,7 +31,7 @@ A React and TypeScript dashboard that maps fictional users from signup through a
 
 ```bash
 npm install
-npm install @syncfusion/react-sankey@1.0.0
+npm install @syncfusion/react-sankey
 npm run dev
 ```
 
