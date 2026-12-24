@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import type { SankeyLinkColorType } from '@syncfusion/react-sankey/src';
+import type { SankeyLinkColorType } from '@syncfusion/react-sankey';
 import { journeyEvents, type TrafficSource } from './data/journeyEvents';
 import { buildJourney, leakReport, pathSteps } from './data/buildJourney';
 import { JourneySankey } from './JourneySankey';
@@ -23,6 +23,7 @@ export default function App() {
   );
 
   const focusLabel = focus === 'all' ? 'All sources' : rows[0].label;
+  const subtitle = `${focus === 'all' ? 'All sources' : rows[0].label} · sample data`;
 
   // Clicking a traffic source focuses its journey; clicking it again shows all sources.
   const handleNodeSelect = (nodeLabel: string) => {
@@ -62,7 +63,7 @@ export default function App() {
           <JourneySankey
             journey={journey}
             colorType={colorMode}
-            subtitle="Track user flow from acquisition channels through signup, activation, and subscription outcomes."
+            subtitle={subtitle}
             onNodeSelect={handleNodeSelect}
           />
         </div>

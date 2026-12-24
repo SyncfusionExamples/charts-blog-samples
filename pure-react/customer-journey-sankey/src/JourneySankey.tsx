@@ -47,7 +47,7 @@ export function JourneySankey({ journey, colorType, subtitle, onNodeSelect }: Jo
         linkSettings={{ colorType, opacity: 0.45, highlightOpacity: 0.9, inactiveOpacity: 0.08, curvature: 0.5 }}
         labelSettings={{ visible: true, edgePlacement: 'Inside' }}
       />
-      <SankeyLegend visible={false} />
+      <SankeyLegend visible={true} />
       <SankeyTooltip
         enable
         valueFormat="n0"
