@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:chart="clr-namespace:Syncfusion.Maui.SurfaceChart;assembly=Syncfusion.Maui.SurfaceChart"
+             xmlns:local="clr-namespace:OceanTemperatureSurface"
+             x:Class="OceanTemperatureSurface.MainPage"
+             x:DataType="local:OceanTemperatureViewModel">
+
+    <ContentPage.BindingContext>
+        <local:OceanTemperatureViewModel />
+    </ContentPage.BindingContext>
+
+    <Grid RowDefinitions="Auto,*" Padding="16" RowSpacing="12">
+
+        <Grid ColumnDefinitions="*,*" ColumnSpacing="12">
+            <Picker Title="Transect" HorizontalOptions="Fill"
+                    FontSize="18"
+                    ItemsSource="{Binding Transects}"
+                    SelectedItem="{Binding SelectedTransect}" />
+            <Picker Grid.Column="1" Title="Rendering mode" HorizontalOptions="Fill"
+                    FontSize="18"
+                    ItemsSource="{Binding Modes}"
+                    SelectedItem="{Binding SelectedMode}" />
+        </Grid>
+
+        <chart:SfSurfaceChart Grid.Row="1"
+                              ItemsSource="{Binding Points}"
+                              XBindingPath="Latitude"
+                              YBindingPath="Temperature"
+                              ZBindingPath="Depth"
+                              Type="{Binding SelectedMode.Type}"
+                              PaletteBrushes="{Binding PaletteBrushes}"
+                              ColorMinimum="{Binding ColorMinimum}"
+                              ColorMaximum="{Binding ColorMaximum}"
+                              ShowColorBar="True"
+                              EmptyPointMode="None"
+                              EnableRotation="True"
+                              Rotate="35"
+                              Tilt="25">
+
+            <!-- Four intervals (five labels) on every axis, so the labels are spread evenly on each edge of the plot box. -->
+            <chart:SfSurfaceChart.XAxis>
+                <chart:SurfaceAxis Minimum="-60" Maximum="60" Interval="30">
+                    <chart:SurfaceAxis.Title>
+                        <chart:SurfaceAxisTitle Text="Latitude (°N)" FontSize="18" />
+                    </chart:SurfaceAxis.Title>
+                    <chart:SurfaceAxis.LabelStyle>
+                        <chart:SurfaceLabelStyle FontSize="18" />
+                    </chart:SurfaceAxis.LabelStyle>
+                </chart:SurfaceAxis>
+            </chart:SfSurfaceChart.XAxis>
+
+            <chart:SfSurfaceChart.YAxis>
+                <chart:SurfaceAxis Minimum="-2" Maximum="30" Interval="8">
+                    <chart:SurfaceAxis.Title>
+                        <chart:SurfaceAxisTitle Text="Temperature (°C)" FontSize="18" />
+                    </chart:SurfaceAxis.Title>
+                    <chart:SurfaceAxis.LabelStyle>
+                        <chart:SurfaceLabelStyle FontSize="18" />
+                    </chart:SurfaceAxis.LabelStyle>
+                </chart:SurfaceAxis>
+            </chart:SfSurfaceChart.YAxis>
+
+            <chart:SfSurfaceChart.ZAxis>
+                <chart:SurfaceAxis Minimum="0" Maximum="1000" Interval="250">
+                    <chart:SurfaceAxis.Title>
+                        <chart:SurfaceAxisTitle Text="Depth (m)" FontSize="18" />
+                    </chart:SurfaceAxis.Title>
+                    <chart:SurfaceAxis.LabelStyle>
+                        <chart:SurfaceLabelStyle FontSize="18" />
+                    </chart:SurfaceAxis.LabelStyle>
+                </chart:SurfaceAxis>
+            </chart:SfSurfaceChart.ZAxis>
+
+            <chart:SfSurfaceChart.ColorBarSettings>
+                <chart:SurfaceColorBarSettings Placement="Auto" TickCount="9">
+                    <chart:SurfaceColorBarSettings.LabelStyle>
+                        <chart:SurfaceLabelStyle LabelFormat="0" FontSize="18" />
+                    </chart:SurfaceColorBarSettings.LabelStyle>
+                </chart:SurfaceColorBarSettings>
+            </chart:SfSurfaceChart.ColorBarSettings>
+        </chart:SfSurfaceChart>
+    </Grid>
+</ContentPage>
